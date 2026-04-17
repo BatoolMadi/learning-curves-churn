@@ -6,4 +6,5 @@ Increasing model complexity would likely help improve results. This could involv
 
 As a next step, it is recommended to experiment with more complex models or improve feature engineering to better capture relationships in the dataset.
 
-Updated after reviewing learning curve results.
+## Final Review
+This update confirms the interpretation of the learning curve results.
